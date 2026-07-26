@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amex-navy: #002663;
+  --color-amex-deep: #00173d;
+  --color-amex-mid: #003087;
+  --color-amex-platinum: #f4f6f8;
+  --color-amex-slate: #e2e8f0;
+  --color-amex-gold: #c4a35a;
+  --color-amex-accent: #006fcf;
+  --color-amex-ink: #0f172a;
+  --color-amex-muted: #64748b;
+  --font-sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--color-amex-ink);
+    background:
+      radial-gradient(ellipse 80% 50% at 10% -10%, rgba(0, 111, 207, 0.08), transparent 55%),
+      radial-gradient(ellipse 60% 40% at 90% 0%, rgba(196, 163, 90, 0.06), transparent 50%),
+      linear-gradient(180deg, #f4f6f8 0%, #e8edf3 100%);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+  }
+
+  .status-border-pulse {
+    animation: status-border 2.4s ease-in-out infinite;
+  }
+
+  .pulse-dot {
+    animation: pulse-dot 1.6s ease-in-out infinite;
+  }
+
+  .feed-enter {
+    animation: feed-enter 0.45s ease-out both;
+  }
+}
+
+@keyframes status-border {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.25);
+    border-color: rgba(220, 38, 38, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.08);
+    border-color: rgba(220, 38, 38, 0.75);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.55;
+  }
+}
+
+@keyframes feed-enter {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
