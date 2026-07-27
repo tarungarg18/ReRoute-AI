@@ -46,11 +46,9 @@ Weights used in the demo: Impact 40%, Cost 25%, Reliability 20%, Policy 10%, Pre
 
 | File | What’s in it |
 |------|----------------|
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | System layers, trip graph, scoring, agents |
-| [docs/FLOWS.md](docs/FLOWS.md) | End-to-end and UI flow diagrams |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | System architecture + E2E sequence (PNG) |
+| [docs/FLOWS.md](docs/FLOWS.md) | Short UI demo path |
 | [docs/Final.pptx](docs/Final.pptx) | Round 1 presentation |
-
-Diagrams live in those markdown files (GitHub renders Mermaid).
 
 ## Stack
 
@@ -79,6 +77,12 @@ docs/
   ARCHITECTURE.md
   FLOWS.md
   Final.pptx
+  diagrams/
+    system-architecture.png
+    e2e-sequence.png
+    trip-graph.png
+    agent-pipeline.png
+    decision-engine.png
 ```
 
 ## Demo scenario
